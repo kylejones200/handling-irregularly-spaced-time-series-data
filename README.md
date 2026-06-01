@@ -11,14 +11,7 @@ Irregular time series have inconsistent time gaps between observations. This bre
 
 - Uneven spacing between timestamps - Dense bursts followed by long gaps - Missing seasonal or trend structure
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
