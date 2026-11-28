@@ -1,13 +1,15 @@
 # Description: Short example for Handling Irregularly Spaced Time Series Data.
 
 import logging
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import signalplot
 from sklearn.gaussian_process import GaussianProcessRegressor
 from sklearn.gaussian_process.kernels import RBF
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(
@@ -109,4 +111,4 @@ plt.legend()
 plt.title("Visualization of Irregular Time Series")
 plt.xlabel("Time")
 plt.ylabel("Value")
-signalplot.save("irregular_time_series_plot.png")
+plt.savefig("irregular_time_series_plot.png")
